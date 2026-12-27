@@ -72,6 +72,7 @@ jobs:
         if: inputs.variant == 'Release'
         continue-on-error: true
         uses: actions/upload-artifact@v7
+          retention-days: 2
         with:
           name: release apk (${{ matrix.arch }})
           path: ZalithLauncher/build/outputs/apk/release/*.apk
@@ -80,6 +81,7 @@ jobs:
         if: inputs.variant == 'Release'
         continue-on-error: true
         uses: actions/upload-artifact@v7
+          retention-days: 2
         with:
           name: mapping (${{ matrix.arch }})
           path: ZalithLauncher/build/outputs/mapping/release/mapping.txt
@@ -88,6 +90,7 @@ jobs:
         if: inputs.variant == 'Debug'
         continue-on-error: true
         uses: actions/upload-artifact@v7
+          retention-days: 2
         with:
           name: debug apk (${{ matrix.arch }})
           path: ZalithLauncher/build/outputs/apk/debug/*.apk
