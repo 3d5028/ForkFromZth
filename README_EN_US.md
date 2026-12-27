@@ -8,7 +8,8 @@
 > [!IMPORTANT]
 > This repository is an **unofficial modified version (fork)** of [Zalith Launcher 2](https://github.com/ZalithLauncher/ZalithLauncher2), and is not affiliated with the upstream project or its maintainers.
 > - Per the upstream GPLv3 additional terms (clause 1): renamed, application ID changed to `app.forkfromzth.fork`, and marked as an unofficial modified version on the startup screen.
-> - Per the upstream GPLv3 additional terms (clause 3): this build does not bundle the official User Agreement and Privacy Policy.
+> - Per the upstream GPLv3 additional terms (clause 3): this build does not bundle the official User Agreement and Privacy Policy; the consent screen shows this fork's own Terms of Use, Disclaimer, and Privacy Policy (see `fork-legal/`).
+> - The development branch is `dev`; `main` only tracks upstream and carries no fork changes.
 > - Changes here represent this fork's author only and are not thoroughly validated; use at your own risk. Please report issues to this repository, not upstream.
 
 > [!IMPORTANT]
@@ -39,7 +40,7 @@ Thank you to every language contributor for helping make Zalith Launcher 2 more 
 ### Build Steps
 
 ```bash
-git clone git@github.com:ZalithLauncher/ZalithLauncher2.git
+git clone https://github.com/3d5028/ForkFromZth.git
 # Open the project in Android Studio and build
 ```
 
@@ -49,7 +50,7 @@ git clone git@github.com:ZalithLauncher/ZalithLauncher2.git
 - **Provided “as is”**: Distributed under GPL-3.0 on an “as is” basis without any express or implied warranty; the author is not liable for any direct or indirect damage caused by using these builds, including but not limited to save corruption, account bans, or device failures.
 - **Third-party services**: Minecraft-related rights belong to Mojang / Microsoft. This fork is not affiliated with them and is not responsible for risks from Microsoft account login, third-party servers/plugins/drivers.
 - **Microsoft login client_id**: This fork bundles no OAuth client_id by default; without `OAUTH_CLIENT_ID` at build time (env var / `.oauth_client_id.txt` / `oauth_client_id` property) Microsoft account login will not work, and anyone supplying their own client_id bears responsibility for its compliance.
-- **No official agreement files**: Per upstream additional term 3, builds do not include the official User Agreement / Privacy Policy and will skip the official consent screen.
+- **No official agreement files**: Per upstream additional term 3, builds do not include the official User Agreement / Privacy Policy. The consent screen shows this fork's own Terms of Use, Disclaimer, and Privacy Policy (see `fork-legal/`), accepted by the user.
 - **Signing**: This fork has no dedicated release key; release builds need your own `STORE_PASSWORD`/`KEY_PASSWORD` or your own keystore. Do not pass off builds as official.
 - **Issues**: Please report to this repository, not upstream.
 

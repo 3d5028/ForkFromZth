@@ -8,7 +8,8 @@
 > [!IMPORTANT]
 > 本仓库是 [Zalith Launcher 2](https://github.com/ZalithLauncher/ZalithLauncher2) 的**非官方修改版（Fork）**，与上游项目及其维护者无关。
 > - 依上游 GPLv3 附加条款第 1 条：已改名、应用 ID 改为 `app.forkfromzth.fork`，并在启动页标注“非官方修改版”。
-> - 依上游 GPLv3 附加条款第 3 条：本构建不捆绑官方《用户协议》与《隐私政策》。
+> - 依上游 GPLv3 附加条款第 3 条：本构建不捆绑官方《用户协议》与《隐私政策》；启动页展示的是本 fork 自拟的《使用条款》《免责声明》《隐私政策》（见 `fork-legal/`）。
+> - 开发分支为 `dev`；`main` 仅用于对齐上游，不含 fork 改动。
 > - 本 fork 的改动只代表本仓库作者，未获充分验证，自取使用；问题请反馈至此仓库，而非上游。
 
 > [!IMPORTANT]
@@ -43,7 +44,7 @@
 ### 构建步骤
 
 ```bash
-git clone git@github.com:ZalithLauncher/ZalithLauncher2.git
+git clone https://github.com/3d5028/ForkFromZth.git
 # 使用 Android Studio 打开项目并进行构建
 ```
 
@@ -56,7 +57,7 @@ git clone git@github.com:ZalithLauncher/ZalithLauncher2.git
 - **按“现状”提供**：依 GPL-3.0 协议按“现状”提供，不附带任何明示或默示担保；作者不对因使用本构建造成的任何直接或间接损失负责，包括但不限于存档损坏、账号封禁、设备故障。
 - **第三方服务**：Minecraft 相关权利归 Mojang / Microsoft 所有，本 fork 与其无关联，也不对微软账号登录、第三方服务器/插件/驱动带来的风险负责。
 - **微软登录 client_id**：本 fork 默认不内置任何 OAuth client_id；构建时未提供 `OAUTH_CLIENT_ID`（环境变量/`.oauth_client_id.txt`/`oauth_client_id` 属性）则微软正版登录不可用，自行配置的 client_id 由配置者自行承担合规责任。
-- **不捆绑官方协议文件**：依上游附加条款第 3 条，本构建不包含官方《用户协议》《隐私政策》，也不会启动官方协议同意页。
+- **不捆绑官方协议文件**：依上游附加条款第 3 条，本构建不包含官方《用户协议》《隐私政策》。启动页展示的是本 fork 自拟的《使用条款》《免责声明》《隐私政策》（见 `fork-legal/`），由使用者自行确认。
 - **签名**：本 fork 未另备发布密钥；release 构建需自备 `STORE_PASSWORD`/`KEY_PASSWORD` 或改用自有签名密钥，不要用上游身份冒充官方。
 - **问题反馈**：请在本仓库反馈，勿向上游提交 issue/PR。
 
