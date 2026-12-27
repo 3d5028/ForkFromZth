@@ -1,0 +1,39 @@
+{
+  "version": "1",
+  "files": [
+    {
+      "effective_region": "zh",
+      "data_list": [
+        {
+          "title": "使用条款",
+          "path": "legal/zh/user_agreement.md"
+        },
+        {
+          "title": "免责声明",
+          "path": "legal/zh/disclaimer.md"
+        },
+        {
+          "title": "隐私政策",
+          "path": "legal/zh/privacy_policy.md"
+        }
+      ]
+    },
+    {
+      "effective_region": "global",
+      "data_list": [
+        {
+          "title": "Terms of Use",
+          "path": "legal/en/user_agreement.md"
+        },
+        {
+          "title": "Disclaimer",
+          "path": "legal/en/disclaimer.md"
+        },
+        {
+          "title": "Privacy Policy",
+          "path": "legal/en/privacy_policy.md"
+        }
+      ]
+    }
+  ]
+}
