@@ -69,7 +69,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewModelScope
 import coil3.compose.AsyncImage
 import com.movtery.zalithlauncher.R
-import com.movtery.zalithlauncher.launcherName
+import com.movtery.zalithlauncher.UPSTREAM_NAME
 import com.movtery.zalithlauncher.path.GLOBAL_JSON
 import com.movtery.zalithlauncher.path.PathManager
 import com.movtery.zalithlauncher.projectInfoSources
@@ -374,10 +374,9 @@ fun SponsorsDialog(
                                     text = stringResource(R.string.sponsors_dialog_title),
                                     style = MaterialTheme.typography.titleMedium
                                 )
-                                val launcherName = remember { launcherName() }
                                 Text(
                                     modifier = Modifier.alpha(0.7f),
-                                    text = stringResource(R.string.about_sponsors_summary, launcherName),
+                                    text = stringResource(R.string.about_sponsors_summary, UPSTREAM_NAME),
                                     style = MaterialTheme.typography.bodySmall
                                 )
                             }
@@ -491,10 +490,9 @@ private fun LastMonthReportDialog(
                             text = stringResource(R.string.sponsors_last_month_title),
                             style = MaterialTheme.typography.titleMedium
                         )
-                        val launcherName = remember { launcherName() }
                         Text(
                             modifier = Modifier.alpha(0.7f),
-                            text = stringResource(R.string.sponsors_last_month_summary, launcherName),
+                            text = stringResource(R.string.sponsors_last_month_summary, UPSTREAM_NAME),
                             style = MaterialTheme.typography.bodySmall
                         )
                     }

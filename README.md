@@ -1,9 +1,15 @@
-# Zalith Launcher 2
-![Downloads](https://img.shields.io/github/downloads/ZalithLauncher/ZalithLauncher2/total)
-[![Sponsor](https://img.shields.io/badge/sponsor-30363D?logo=GitHub-Sponsors)](https://afdian.com/a/MovTery)
+# ForkFromZth Launcher
+![Downloads](https://img.shields.io/github/downloads/3d5028/ForkFromZth/total)
+[![Sponsor upstream](https://img.shields.io/badge/sponsor%20upstream-30363D?logo=GitHub-Sponsors)](https://afdian.com/a/MovTery)
 
 [English](README_EN_US.md) | [繁體中文](README_ZH_TW.md)
 
+
+> [!IMPORTANT]
+> 本仓库是 [Zalith Launcher 2](https://github.com/ZalithLauncher/ZalithLauncher2) 的**非官方修改版（Fork）**，与上游项目及其维护者无关。
+> - 依上游 GPLv3 附加条款第 1 条：已改名、应用 ID 改为 `app.forkfromzth.fork`，并在启动页标注“非官方修改版”。
+> - 依上游 GPLv3 附加条款第 3 条：本构建不捆绑官方《用户协议》与《隐私政策》。
+> - 本 fork 的改动只代表本仓库作者，未获充分验证，自取使用；问题请反馈至此仓库，而非上游。
 
 > [!IMPORTANT]
 > 该项目与 [ZalithLauncher](https://github.com/ZalithLauncher/ZalithLauncher) 属于两个完全不同的项目  
@@ -43,6 +49,16 @@ git clone git@github.com:ZalithLauncher/ZalithLauncher2.git
 
 
 
+
+## ⚠️ 免责声明
+
+- **非官方修改版**：本仓库是 [Zalith Launcher 2](https://github.com/ZalithLauncher/ZalithLauncher2) 的非官方 Fork，与上游项目及其维护者无任何隶属、合作或担保关系。
+- **按“现状”提供**：依 GPL-3.0 协议按“现状”提供，不附带任何明示或默示担保；作者不对因使用本构建造成的任何直接或间接损失负责，包括但不限于存档损坏、账号封禁、设备故障。
+- **第三方服务**：Minecraft 相关权利归 Mojang / Microsoft 所有，本 fork 与其无关联，也不对微软账号登录、第三方服务器/插件/驱动带来的风险负责。
+- **微软登录 client_id**：本 fork 默认不内置任何 OAuth client_id；构建时未提供 `OAUTH_CLIENT_ID`（环境变量/`.oauth_client_id.txt`/`oauth_client_id` 属性）则微软正版登录不可用，自行配置的 client_id 由配置者自行承担合规责任。
+- **不捆绑官方协议文件**：依上游附加条款第 3 条，本构建不包含官方《用户协议》《隐私政策》，也不会启动官方协议同意页。
+- **签名**：本 fork 未另备发布密钥；release 构建需自备 `STORE_PASSWORD`/`KEY_PASSWORD` 或改用自有签名密钥，不要用上游身份冒充官方。
+- **问题反馈**：请在本仓库反馈，勿向上游提交 issue/PR。
 
 ## 📜 License
 

@@ -31,8 +31,11 @@ import com.movtery.zalithlauncher.utils.network.withRetry
 import com.movtery.zalithlauncher.utils.string.decodeBase64
 import io.ktor.client.request.*
 
-private val encoded = byteArrayOf(90, 97, 108, 105, 116, 104, 32, 76, 97, 117, 110, 99, 104, 101, 114)
-fun launcherName(): String = String(encoded, Charsets.UTF_8)
+// fork: 不再硬编码上游名称，使用 gradle.properties 中的启动器名
+fun launcherName(): String = BuildKeys.LAUNCHER_NAME
+
+/** 上游项目名，用于作者/赞助等指向上游的文案 */
+const val UPSTREAM_NAME: String = "Zalith Launcher 2"
 
 /** Zalith-Info 仓库文件的数据源 */
 fun projectInfoSources(

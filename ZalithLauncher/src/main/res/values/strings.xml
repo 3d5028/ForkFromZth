@@ -229,6 +229,8 @@
     <string name="error_gateway_timeout">(%s) The server did not receive a timely response</string>
     <!-- Subtitle shown below the animated welcome title -->
     <string name="welcome_screen_subtitle">Come and experience something new.</string>
+    <!-- Badge on the welcome screen marking this as an unofficial modified build -->
+    <string name="unofficial_build_badge">Unofficial modified version</string>
     <!-- First welcome introduction paragraph; %1$s is the launcher name -->
     <string name="welcome_screen_intro_primary">Welcome to %1$s, a third-party Minecraft: Java Edition launcher designed for Android devices.</string>
     <!-- Second introduction paragraph describing the PojavLauncher core -->

@@ -233,8 +233,8 @@ android {
     }
 
     defaultConfig {
-        applicationId = zalithPackageName
-        applicationIdSuffix = ".v2"
+        // fork: 应用 ID 不含上游名称，与官方 APK 可共存（上游附加条款第 1 条）
+        applicationId = "app.forkfromzth.fork"
         minSdk = 26
         targetSdk = 34
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
